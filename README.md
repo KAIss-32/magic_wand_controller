@@ -35,7 +35,7 @@
 * **链路与功耗**：星闪指令传输延迟 **≤ 20 ms**，魔法棒待机电流 **0.1 mA**（典型工作电流 46 mA）。
 
 ### 1. 全套系统与硬件实物
-![全套系统正面全局图](docs/images/03_hardware_and_demos/10_system_front_overview.jpg)
+![全套系统正面全局图](docs/images/03_hardware_and_demos/11_system_angle45_overview.jpg)
 
 | 魔法棒主体细节（OLED 实时姿态） | 魔法棒迎宾底座（人体红外 + 双舵机） |
 | :---: | :---: |
