@@ -41,10 +41,23 @@
 | :---: | :---: |
 | ![魔法棒主体细节](docs/images/03_hardware_and_demos/13_wand_main_closeup.jpg) | ![魔法棒迎宾底座](docs/images/03_hardware_and_demos/12_wand_base_hardware.jpg) |
 
-### 2. 轨迹识别与智能家居联动演示
-![轨迹识别控制功能展示](docs/images/03_hardware_and_demos/14_gesture_control_demo.jpg)
+### 2. 单设备精准指向与轨迹控制
 
-### 3. 自制硬件原理图与 PCB
+| 电视控制（指向唤醒 / 左滑换台 / 上抬关闭） | 风扇调速（画“1”一档 / 画“2”二档 / 上抬关闭） |
+| :---: | :---: |
+| ![电视控制](docs/gifs/01_tv_control.gif) | ![风扇调速](docs/gifs/02_fan_control.gif) |
+
+| 舵机转向（左滑左转 / 右滑右转 / 上抬关闭） | 电灯开关（下滑点亮 / 上抬关闭） |
+| :---: | :---: |
+| ![舵机转向](docs/gifs/03_servo_control.gif) | ![电灯开关](docs/gifs/04_light_control.gif) |
+
+### 3. 多设备场景切换（双机位实拍）
+
+| 空中画矩形：同时开启风扇与电灯 | 空中画圆形：同时开启电视与舵机 |
+| :---: | :---: |
+| ![矩形场景联动](docs/gifs/05_scene_rectangle_fan_light.gif) | ![圆形场景联动](docs/gifs/06_scene_circle_tv_servo.gif) |
+
+### 4. 自制硬件原理图与 PCB
 * 魔法棒主体原理图与 PCB：`docs/images/02_pcb_and_schematics/04_wand_main_schematic.jpg` / `05_wand_main_pcb.jpg`
 * 智能家居终端原理图与 PCB：`docs/images/02_pcb_and_schematics/06_smart_home_terminal_schematic.jpg` / `07_smart_home_terminal_pcb.jpg`
 * 魔法棒底座原理图与 PCB：`docs/images/02_pcb_and_schematics/08_wand_base_schematic.jpg` / `09_wand_base_pcb.jpg`
